@@ -1,9 +1,12 @@
 👋 Hello,
 
 - I’m interested in rust, javascript, python, react, typescript, LLMs, react native, aws cloud, nosql, serverless functions, data security, rapid development.
-- I am long-time practitioner of user centered experience design and artificial intelligence applications 
 
-- 🌱 I’m currently experimenting with open ai, various copilots, phaserjs , data analysis
+- I am long-time practitioner of user centered experience design and artificial intelligence applications.
+
+- Deep experience with software engineering, software development with or without AI / LLM coding, software engineering management, and software product development.
+
+- 🌱 I’m currently experimenting with llm coding, claude, open ai, phaserjs , data analysis
 
 - 💞️ I’m looking to collaborate on building amazing and impactful systems.
 
@@ -23,7 +26,7 @@
 - Soundfonts are a standard way to obtain a basic set of samples.
 - Soundfonts originated with video game cards, as a way to assure a minimum set of sounds.
 - Users like me often search around for drum samples when sound fonts already have them available
-- Implements an AU and VST3 plugin
+- Implements an AU and VST3 plugin using Rust 
 
 ### Mimesys AI
 Most recently, I've been working on **Mimesys AI**—a workspace designed to make teams faster with AI *without* relying on endless copy/paste between chat windows.
@@ -37,6 +40,7 @@ Mimesys AI emphasizes:
 Project: https://www.mimesys.ai/
 
 ## Tech I use constantly 
+- Rust
 - JavaScript/TypeScript, Python
 - React / nextjs, modern web app stacks
 - supabase, postgres
