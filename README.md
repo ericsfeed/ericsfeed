@@ -1,6 +1,6 @@
 👋 Hello,
 
-- I’m interested in rust, javascript, python, react, typescript, LLMs, react native, aws cloud, nosql, serverless functions, data security, rapid development.
+- I’m interested in rust, javascript, python, react, typescript, LLMs, react native, aws cloud, nosql, serverless functions, maintaining privacy, data security, rapid development.
 
 - I am long-time practitioner of user centered experience design and artificial intelligence applications.
 
