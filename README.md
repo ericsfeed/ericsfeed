@@ -20,7 +20,7 @@
 - Out of the box browser bookmark functions are mostly not helpful. I created this manager to make it easier to use my thousands of bookmarks. 
 - Private by design. It runs only on your Mac and stores everything in a local database. Nothing is sent anywhere, unless you choose to fetch site icons, and it asks first.
 - Brings in bookmarks from Safari, Chrome and Firefox. It reads each browser's bookmarks file, keeping the original dates and your Reading List, and shows a preview before changing anything. Reading Safari's file directly needs Full Disk Access, which you grant yourself; importing an exported file needs no special access.
-- Small, open and easy to install. It's one Python file using only the standard library, MIT licensed, and adds two Spotlight apps with one command.
+- Small, open source, and easy to install. It's one Python file using only the standard library, MIT licensed, and adds two Spotlight apps with one command.
 
 ### Padwell - A sound font player
 
